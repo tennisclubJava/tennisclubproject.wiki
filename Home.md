@@ -1,0 +1,16 @@
+###  Welcome to our **_Wiki project_** !
+***
+Team : Brown
+ 
+Project : Managing a Tennis Club
+
+Course : PA165 - Enterprise Java
+<br/><br/><br/>
+
+Masaryk University - Faculty of Informatics
+
+
+<br/><br/><br/>
+
+<P align=right>For more information about our project : 
+<a href="https://github.com/thomasmeon/tennisclubproject/wiki/Description-of-the-project">Click here</a></P>
